@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="dea2f623-83b5-47e0-b3c2-7c79ac2736d7" name="Changes" comment="Entradas de datos comprobadas Closes #1">
+    <list default="true" id="dea2f623-83b5-47e0-b3c2-7c79ac2736d7" name="Changes" comment="Comprobación existencia fichero Closes #2">
       <change beforePath="$PROJECT_DIR$/gestion_archivo.py" beforeDir="false" afterPath="$PROJECT_DIR$/gestion_archivo.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -92,7 +92,15 @@
       <option name="project" value="LOCAL" />
       <updated>1774697687641</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Comprobación existencia fichero Closes #2">
+      <option name="closed" value="true" />
+      <created>1774697963249</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1774697963249</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="UnknownFeatures">
@@ -114,6 +122,7 @@
     <MESSAGE value="Prueba CI" />
     <MESSAGE value="Prueba CI 2" />
     <MESSAGE value="Entradas de datos comprobadas Closes #1" />
-    <option name="LAST_COMMIT_MESSAGE" value="Entradas de datos comprobadas Closes #1" />
+    <MESSAGE value="Comprobación existencia fichero Closes #2" />
+    <option name="LAST_COMMIT_MESSAGE" value="Comprobación existencia fichero Closes #2" />
   </component>
 </project>

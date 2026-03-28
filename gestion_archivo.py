@@ -39,5 +39,3 @@ with open(archivo, "r", encoding="utf-8") as fichero:
     for linea in fichero:
         # Imprimimos la linea sin el salto de linea adicional del texto (strip())
         print(linea.strip())
-
-print("sincro")

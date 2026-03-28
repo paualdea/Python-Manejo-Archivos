@@ -22,7 +22,7 @@ El programa sigue el siguiente flujo:
 
 ## Instrucciones de Uso
 
-Para ejecutar este programa, es necesario descargar el código fuente y ejecutar el fichero `gestion_archivo.py`.
+Para ejecutar este programa, es necesario descargar el [código fuente](https://git.paualdea.com/paualdea/Python-Manejo-Archivos/-/releases) y ejecutar el fichero `gestion_archivo.py`.
 
 ---
 Este proyecto sirve como evidencia del aprendizaje sobre el manejo de archivos en Python, de la asignatura **Programación en Python**.

@@ -1,10 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="dea2f623-83b5-47e0-b3c2-7c79ac2736d7" name="Changes" comment="Leer contenido fichero Closes #4">
-      <change beforePath="$PROJECT_DIR$/.gitlab-ci.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.gitlab-ci.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-    </list>
+    <list default="true" id="dea2f623-83b5-47e0-b3c2-7c79ac2736d7" name="Changes" comment="Prueba sincronización github III" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -117,7 +114,31 @@
       <option name="project" value="LOCAL" />
       <updated>1774698717579</updated>
     </task>
-    <option name="localTasksCounter" value="9" />
+    <task id="LOCAL-00009" summary="Prueba sincronización github">
+      <option name="closed" value="true" />
+      <created>1774701550608</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1774701550608</updated>
+    </task>
+    <task id="LOCAL-00010" summary="Prueba sincronización github II">
+      <option name="closed" value="true" />
+      <created>1774701719672</created>
+      <option name="number" value="00010" />
+      <option name="presentableId" value="LOCAL-00010" />
+      <option name="project" value="LOCAL" />
+      <updated>1774701719672</updated>
+    </task>
+    <task id="LOCAL-00011" summary="Prueba sincronización github III">
+      <option name="closed" value="true" />
+      <created>1774701841781</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1774701841781</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="UnknownFeatures">
@@ -142,6 +163,9 @@
     <MESSAGE value="Comprobación existencia fichero Closes #2" />
     <MESSAGE value="Acceso y escritura fichero Closes #2" />
     <MESSAGE value="Leer contenido fichero Closes #4" />
-    <option name="LAST_COMMIT_MESSAGE" value="Leer contenido fichero Closes #4" />
+    <MESSAGE value="Prueba sincronización github" />
+    <MESSAGE value="Prueba sincronización github II" />
+    <MESSAGE value="Prueba sincronización github III" />
+    <option name="LAST_COMMIT_MESSAGE" value="Prueba sincronización github III" />
   </component>
 </project>

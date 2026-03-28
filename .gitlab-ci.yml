@@ -17,12 +17,18 @@ sync_to_github:
   before_script:
     - apk add --no-cache git curl
   script:
+    # 1. Crear el repo (ya vimos que funciona)
     - |
       curl -H "Authorization: token $GH_TOKEN" \
            -d "{\"name\": \"$CI_PROJECT_NAME\", \"private\": false}" \
-           https://api.github.com/user/repos || true
+           https://api.api.github.com/user/repos || true
+
+    # 2. Configurar el remoto
     - git remote add github https://$GH_USER:$GH_TOKEN@github.com/$GH_USER/$CI_PROJECT_NAME.git
-    - git push --mirror github
+
+    # 3. EMPUJE EXPLÍCITO (En lugar de --mirror que es más caprichoso en CI)
+    # Enviamos la rama actual a GitHub con el mismo nombre
+    - git push github HEAD:refs/heads/$CI_COMMIT_REF_NAME --force --tags
   rules:
     - if: $CI_COMMIT_BRANCH == "master"  # <--- Asegúrate de que coincida con tu rama
     - if: $CI_COMMIT_BRANCH == "main"    # Por si acaso usas ambas

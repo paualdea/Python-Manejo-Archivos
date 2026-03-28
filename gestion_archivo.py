@@ -1,5 +1,6 @@
 # Actividad 1 - Manejo de archivos
 import os
+import sys
 
 archivo = "datos.txt"
 
@@ -23,11 +24,18 @@ try:
 # Capturamos el error lanzado si no introducimos un dato correcto (ValueError)
 except ValueError:
     print("\nIntroduce una edad correcta")
+    sys.exit()
 
-# Añadimos una linea al fichero y luego mostramos el contenido del fichero
+# Añadimos una linea al fichero en modo append
 with open(archivo, "a", encoding="utf-8") as fichero:
     # Metemos la nueva linea con write()
     fichero.write(f"{nombre}, {edad} años\n")
 
+# Ahora abrimos el fichero en modo read (r) y mostramos el contenido
+with open(archivo, "r", encoding="utf-8") as fichero:
+    print("\n")
 
-
+    # Creamos un bucle for que lea todas las lineas del fichero
+    for linea in fichero:
+        # Imprimimos la linea sin el salto de linea adicional del texto (strip())
+        print(linea.strip())

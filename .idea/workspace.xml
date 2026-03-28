@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="dea2f623-83b5-47e0-b3c2-7c79ac2736d7" name="Changes" comment="Creación repositorio">
+    <list default="true" id="dea2f623-83b5-47e0-b3c2-7c79ac2736d7" name="Changes" comment="Prueba CI">
+      <change beforePath="$PROJECT_DIR$/.gitlab-ci.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.gitlab-ci.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/gestion_archivo.py" beforeDir="false" afterPath="$PROJECT_DIR$/gestion_archivo.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -59,7 +61,15 @@
       <option name="project" value="LOCAL" />
       <updated>1774694646953</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Prueba CI">
+      <option name="closed" value="true" />
+      <created>1774695381023</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1774695381023</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="UnknownFeatures">
@@ -78,6 +88,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Creación repositorio" />
-    <option name="LAST_COMMIT_MESSAGE" value="Creación repositorio" />
+    <MESSAGE value="Prueba CI" />
+    <option name="LAST_COMMIT_MESSAGE" value="Prueba CI" />
   </component>
 </project>

@@ -1,5 +1,15 @@
 # Actividad 1 - Manejo de archivos
 
+import os
+
+archivo = "datos.txt"
+
+# Comprobamos que el fichero exista, sino, lo creamos
+if not os.path.exists(archivo):
+    with open(archivo, "w"):
+        # Creamos el fichero
+        pass
+
 # Pedimos por input() los datos del usuario
 nombre = input("Introduzca su nombre: ")
 
